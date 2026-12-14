@@ -1,0 +1,8 @@
+crewai>=1.15.50
+crewai-tools
+google-genai
+psycopg2-binary
+requests
+pydantic
+fastapi
+uvicorn
